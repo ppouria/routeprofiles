@@ -7,7 +7,7 @@ ruleset_gen emits:
 
 `static` gives the map internal linkage, so every translation unit that
 includes srslist.h gets its own private copy and builds an independent
-~0.5 MB heap map at startup. Across Throne that was ~40 MB of duplicated RAM
+~0.5 MB heap map at startup. Across RebConnect that was ~40 MB of duplicated RAM
 (only hidden when CMake UNITY_BUILD happened to merge the includes).
 
 This rewrites it into a single, sorted, constant-initialized array:
