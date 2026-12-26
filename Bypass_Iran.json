@@ -21,8 +21,8 @@
     "action": "route",
     "outbound": "direct",
     "rule_set": [
-        "geoip-ir",
-        "geosite-ir"
+        "https://raw.githubusercontent.com/FDeghy/Iran-sing-box-rules/rule-set/geoip-ir.srs",
+        "https://raw.githubusercontent.com/FDeghy/Iran-sing-box-rules/rule-set/geosite-ir.srs"
     ]
 }
 ]
